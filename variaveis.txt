@@ -1,9 +1,0 @@
-
-- ALVO E IDENTIFICACAO: ID, Case Number, Arrest (variavel-alvo), Domestic
-
-- TEMPO: Date, Year, Updated On
-
-- CLASSIFICACAO DO CRIME: IUCR, Primary Type, Description, FBI Code
-
-- LOCALIZACAO E DIVISAO TERRITORIAL: Block, Location Description, Beat, District, Ward, Community Area,
-    X Coordinate, Y Coordinate, Latitude, Longitude, Location
