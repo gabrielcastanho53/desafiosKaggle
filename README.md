@@ -26,8 +26,6 @@ Python 3.12. Em um ambiente virtual:
 pip install -r requirements.txt
 ```
 
-O `typst` (incluído no requirements) só é usado para gerar o PDF do relatório.
-
 ## Ordem de execução
 
 | Passo | Arquivo | O que faz | Tempo* |
@@ -38,7 +36,6 @@ O `typst` (incluído no requirements) só é usado para gerar o PDF do relatóri
 | 4 | `04_submissoes.py` | Modelos finais em 100% do treino, stacking e `submissoes/*.csv` | 40 min |
 | 5 | `05_analises.py` | Curvas de aprendizado, épocas da MLP, importância, ablação, validação temporal, McNemar | 2 h 15 min |
 | 6 | `06_figuras.py` | Figuras e `resultados/tabela_comparacao.csv` | 1 min |
-| 7 | `07_relatorio.py` | Gera o relatório em PDF a partir de `resultados/` (usa a pasta `relatorio/`, entregue junto com o relatório e fora deste repositório) | 10 s |
 
 \* Intel Core i7-9750H, 16 GB de RAM, sem GPU.
 
@@ -51,7 +48,7 @@ Cada script aceita uma lista de técnicas para rodar só parte, por exemplo
   na codificação pela média do alvo e em todos os modelos.
 - Todo pré-processamento que aprende com os dados fica dentro de um `Pipeline` do scikit-learn,
   ajustado só com a parte de treino de cada divisão.
-- Todos os números do relatório são lidos dos arquivos de `resultados/`; nenhum é digitado à mão.
+- Todos os números do relatório vêm dos arquivos de `resultados/`, gerados pelos scripts acima.
 
 ## Estrutura
 
@@ -61,7 +58,6 @@ src/dados.py       leitura, engenharia de atributos, pré-processadores, divisõ
 src/modelos.py     construtores das técnicas (Pipeline completo) e a regra por IUCR
 src/avaliacao.py   métricas e validação cruzada
 src/graficos.py    estilo único das figuras
-relatorio/         modelo do relatório (entregue com o relatório, fora deste repositório)
 resultados/        números (json/csv) produzidos pelos scripts
 figuras/           figuras (png) produzidas pelos scripts
 submissoes/        arquivos enviados ao Kaggle
@@ -70,7 +66,7 @@ submissoes/        arquivos enviados ao Kaggle
 ## Pontuações do Kaggle
 
 Depois de submeter, registre as pontuações em `resultados/kaggle.json` e rode
-`python 06_figuras.py && python 07_relatorio.py`:
+`python 06_figuras.py`:
 
 ```json
 {
@@ -78,11 +74,9 @@ Depois de submeter, registre as pontuações em `resultados/kaggle.json` e rode
 }
 ```
 
-(troque os zeros e a data pelos valores mostrados no Kaggle; um campo zerado aparece como
-"pendente" no PDF).
+(troque os zeros e a data pelos valores mostrados no Kaggle).
 
 As chaves são `baseline`, `regra_iucr`, `logistica`, `mlp`, `floresta`, `boosting` e `stacking`.
-A captura de tela da página *My Submissions* vai em `figuras/kaggle_my_submissions.png`.
 
 ## Código de terceiros
 
@@ -91,5 +85,5 @@ Nenhum notebook público ou tutorial foi copiado.
 ## Pacote de entrega
 
 ```bash
-zip -r ML_Kaggle_CastanhoDaRosa_Mariane.zip README.md requirements.txt 0*.py src relatorio resultados figuras submissoes roteiro_video.md -x "*/__pycache__/*" "relatorio/relatorio.typ"
+zip -r ML_Kaggle_CastanhoDaRosa_Mariane.zip README.md requirements.txt 0[1-6]_*.py src resultados figuras submissoes -x "*/__pycache__/*"
 ```
