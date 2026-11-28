@@ -1,0 +1,11 @@
+# dados do Kaggle (não redistribuir; baixar pela aba Data do desafio)
+dados/
+# cache, logs e arquivos gerados
+.cache/
+logs/
+__pycache__/
+relatorio/relatorio.typ
+*.zip
+# sistema e Word
+.DS_Store
+~$*
