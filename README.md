@@ -84,10 +84,9 @@ Depois de submeter, registre as pontuações em `resultados/kaggle.json` e rode
 As chaves são `baseline`, `regra_iucr`, `logistica`, `mlp`, `floresta`, `boosting` e `stacking`.
 A captura de tela da página *My Submissions* vai em `figuras/kaggle_my_submissions.png`.
 
-## Código de terceiros e IA
+## Código de terceiros
 
-Nenhum notebook público ou tutorial foi copiado. O uso de IA generativa está declarado no
-Apêndice C do relatório.
+Nenhum notebook público ou tutorial foi copiado.
 
 ## Pacote de entrega
 
