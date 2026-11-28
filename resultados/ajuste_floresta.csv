@@ -1,0 +1,13 @@
+params,mean_train_score,mean_test_score,std_test_score,mean_fit_time,rank_test_score
+"{'modelo__min_samples_leaf': 3, 'modelo__max_features': 0.3, 'modelo__max_depth': None}",0.9160301512882114,0.8920354949022157,0.0003188940297353177,12.985601663589478,1
+"{'modelo__min_samples_leaf': 30, 'modelo__max_features': 0.5, 'modelo__max_depth': 16}",0.900158804555906,0.892026340034248,0.0004210009678339471,33.17388836542765,2
+"{'modelo__min_samples_leaf': 3, 'modelo__max_features': 0.5, 'modelo__max_depth': None}",0.9178927916453968,0.8919943062275738,0.0002214794427689027,24.870519558588665,3
+"{'modelo__min_samples_leaf': 5, 'modelo__max_features': 0.3, 'modelo__max_depth': 24}",0.9093987842217984,0.8919805756849656,0.0002709227085301944,12.93622056643168,4
+"{'modelo__min_samples_leaf': 10, 'modelo__max_features': 0.5, 'modelo__max_depth': 16}",0.9038474746108216,0.8919576936674084,0.0003239577602435966,34.75048613548279,5
+"{'modelo__min_samples_leaf': 3, 'modelo__max_features': 0.5, 'modelo__max_depth': 16}",0.9085498418009021,0.8919393887696668,0.0003646560057403125,21.101492484410603,6
+"{'modelo__min_samples_leaf': 5, 'modelo__max_features': 0.5, 'modelo__max_depth': 16}",0.9065842294272418,0.891916505683937,0.0002660020643481185,20.447229385375977,7
+"{'modelo__min_samples_leaf': 30, 'modelo__max_features': 0.5, 'modelo__max_depth': 24}",0.9002503352337264,0.891861586403853,0.0003363045058758137,33.63780069351196,8
+"{'modelo__min_samples_leaf': 30, 'modelo__max_features': 'sqrt', 'modelo__max_depth': None}",0.8992091783642743,0.8917746331914276,0.0002197026556489724,9.542421261469523,9
+"{'modelo__min_samples_leaf': 30, 'modelo__max_features': 'sqrt', 'modelo__max_depth': 16}",0.8991176478906618,0.8917059848767437,0.00030968990853273026,8.76570987701416,10
+"{'modelo__min_samples_leaf': 3, 'modelo__max_features': 0.5, 'modelo__max_depth': 24}",0.9158516677906725,0.8915869972293072,0.0002858679928274895,36.7717235883077,11
+"{'modelo__min_samples_leaf': 3, 'modelo__max_features': 0.8, 'modelo__max_depth': None}",0.919062091925622,0.8915778445605184,0.00019907070950727436,33.04439926147461,12

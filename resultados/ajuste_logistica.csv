@@ -1,0 +1,17 @@
+params,mean_train_score,mean_test_score,std_test_score,mean_fit_time,rank_test_score
+"{'modelo__C': 0.1, 'modelo__class_weight': None, 'pre': 'com interações (média do alvo)'}",0.9007377333669422,0.8906579622961167,0.00046112272981290787,1.873986005783081,1
+"{'modelo__C': 10.0, 'modelo__class_weight': None, 'pre': 'com interações (média do alvo)'}",0.8996485238396309,0.8903513359847114,0.0004499936363109826,3.0231669743855796,2
+"{'modelo__C': 1.0, 'modelo__class_weight': None, 'pre': 'com interações (média do alvo)'}",0.9000398151020058,0.8903421828132531,0.0004732586963690306,2.680100917816162,3
+"{'modelo__C': 0.01, 'modelo__class_weight': None, 'pre': 'com interações (média do alvo)'}",0.9011061423290072,0.8902735353782408,0.0005373656950053383,3.9089206059773765,4
+"{'modelo__C': 0.1, 'modelo__class_weight': None, 'pre': 'sem interações'}",0.888770152778669,0.8879944307463449,0.0006943522783511564,2.223025401433309,5
+"{'modelo__C': 10.0, 'modelo__class_weight': None, 'pre': 'sem interações'}",0.8890287260080815,0.8879807013975766,0.0006575094651675697,2.7605977058410645,6
+"{'modelo__C': 1.0, 'modelo__class_weight': None, 'pre': 'sem interações'}",0.8890081313565953,0.8879623945519907,0.0007780311113989558,2.31126340230306,7
+"{'modelo__C': 0.01, 'modelo__class_weight': None, 'pre': 'sem interações'}",0.8852439499776988,0.884749683270786,0.000683762163461109,3.3828975359598794,8
+"{'modelo__C': 0.01, 'modelo__class_weight': 'balanced', 'pre': 'com interações (média do alvo)'}",0.8761984733516849,0.8563707205612098,0.0027467632631265333,1.1172313690185547,9
+"{'modelo__C': 0.1, 'modelo__class_weight': 'balanced', 'pre': 'com interações (média do alvo)'}",0.8721940256517894,0.853963473728078,0.002875456348706991,2.0024850368499756,10
+"{'modelo__C': 1.0, 'modelo__class_weight': 'balanced', 'pre': 'com interações (média do alvo)'}",0.8700270475431137,0.8530756309882159,0.002628951090304222,2.7578259309132895,11
+"{'modelo__C': 10.0, 'modelo__class_weight': 'balanced', 'pre': 'com interações (média do alvo)'}",0.8692398876943449,0.852823924648065,0.002330502044489826,3.411118745803833,12
+"{'modelo__C': 0.1, 'modelo__class_weight': 'balanced', 'pre': 'sem interações'}",0.8514578483711196,0.8489384654751563,0.0025460641157068558,1.7901439666748047,13
+"{'modelo__C': 1.0, 'modelo__class_weight': 'balanced', 'pre': 'sem interações'}",0.8516729453241937,0.8488743939032858,0.002425726480693205,2.919842004776001,14
+"{'modelo__C': 10.0, 'modelo__class_weight': 'balanced', 'pre': 'sem interações'}",0.8516477746681864,0.8487645561599558,0.0027745653106897215,3.436533053716024,15
+"{'modelo__C': 0.01, 'modelo__class_weight': 'balanced', 'pre': 'sem interações'}",0.8444351908434559,0.8429295007469474,0.0027170538156558173,1.169679323832194,16

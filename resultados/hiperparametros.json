@@ -1,0 +1,56 @@
+{
+ "logistica": {
+  "params": {
+   "C": 0.1,
+   "class_weight": null,
+   "interacoes": true
+  },
+  "acuracia_ajuste_media": 0.8906579622961167,
+  "acuracia_ajuste_dp": 0.00046112272981290787,
+  "acuracia_ajuste_treino": 0.9007377333669422,
+  "n_configuracoes": 16,
+  "tempo_busca_s": 77.10923004600045
+ },
+ "boosting": {
+  "params": {
+   "min_samples_leaf": 100,
+   "max_leaf_nodes": 63,
+   "max_features": 0.4,
+   "learning_rate": 0.05,
+   "l2_regularization": 0.1
+  },
+  "acuracia_ajuste_media": 0.8922002475272718,
+  "acuracia_ajuste_dp": 0.00037152220655220584,
+  "acuracia_ajuste_treino": 0.9044858969471218,
+  "n_configuracoes": 20,
+  "tempo_busca_s": 461.18620727399684
+ },
+ "floresta": {
+  "params": {
+   "min_samples_leaf": 3,
+   "max_features": 0.3,
+   "max_depth": null
+  },
+  "acuracia_ajuste_media": 0.8920354949022157,
+  "acuracia_ajuste_dp": 0.0003188940297353177,
+  "acuracia_ajuste_treino": 0.9160301512882114,
+  "n_configuracoes": 12,
+  "tempo_busca_s": 921.815835221998
+ },
+ "mlp": {
+  "params": {
+   "learning_rate_init": 0.001,
+   "hidden_layer_sizes": [
+    256,
+    128
+   ],
+   "batch_size": 256,
+   "alpha": 0.01
+  },
+  "acuracia_ajuste_media": 0.8919714218851703,
+  "acuracia_ajuste_dp": 0.0005166888292487872,
+  "acuracia_ajuste_treino": 0.9034836440566494,
+  "n_configuracoes": 12,
+  "tempo_busca_s": 204.00957053199818
+ }
+}

@@ -1,0 +1,13 @@
+params,mean_train_score,mean_test_score,std_test_score,mean_fit_time,rank_test_score
+"{'modelo__learning_rate_init': 0.001, 'modelo__hidden_layer_sizes': (256, 128), 'modelo__batch_size': 256, 'modelo__alpha': 0.01}",0.9034836440566494,0.8919714218851703,0.0005166888292487872,27.387060006459553,1
+"{'modelo__learning_rate_init': 0.0003, 'modelo__hidden_layer_sizes': (256, 128), 'modelo__batch_size': 1024, 'modelo__alpha': 1e-05}",0.90200084891069,0.8917517518022073,0.00010873462351856556,17.187847296396892,2
+"{'modelo__learning_rate_init': 0.0003, 'modelo__hidden_layer_sizes': (128,), 'modelo__batch_size': 256, 'modelo__alpha': 0.001}",0.9025134212814087,0.8915869950929619,0.00041340733883409367,19.39840579032898,3
+"{'modelo__learning_rate_init': 0.0003, 'modelo__hidden_layer_sizes': (128,), 'modelo__batch_size': 1024, 'modelo__alpha': 0.01}",0.9022456936552906,0.8915412294870056,0.000577600774138745,14.699676036834717,4
+"{'modelo__learning_rate_init': 0.001, 'modelo__hidden_layer_sizes': (128,), 'modelo__batch_size': 1024, 'modelo__alpha': 1e-05}",0.9023875669646237,0.8915091941723231,0.0006520211058556779,8.283143281936646,5
+"{'modelo__learning_rate_init': 0.0003, 'modelo__hidden_layer_sizes': (256, 128), 'modelo__batch_size': 1024, 'modelo__alpha': 0.01}",0.9016209982015543,0.8914817339667778,0.0005621840150708831,16.853138605753582,6
+"{'modelo__learning_rate_init': 0.003, 'modelo__hidden_layer_sizes': (128, 64), 'modelo__batch_size': 1024, 'modelo__alpha': 0.0001}",0.9033005813972186,0.8913398644902853,0.0001640474449180287,7.507198651631673,7
+"{'modelo__learning_rate_init': 0.0003, 'modelo__hidden_layer_sizes': (256, 128, 64), 'modelo__batch_size': 4096, 'modelo__alpha': 1e-05}",0.9030237004425606,0.8910652730537266,0.0002693594856678883,17.965225537618,8
+"{'modelo__learning_rate_init': 0.001, 'modelo__hidden_layer_sizes': (256, 128, 64), 'modelo__batch_size': 1024, 'modelo__alpha': 0.001}",0.9028360701197234,0.8909645897385285,0.0005027609953274128,15.88111392656962,9
+"{'modelo__learning_rate_init': 0.003, 'modelo__hidden_layer_sizes': (128, 64), 'modelo__batch_size': 1024, 'modelo__alpha': 0.001}",0.9057535975590877,0.8908501799649117,0.00033137586212209584,9.037625869115194,10
+"{'modelo__learning_rate_init': 0.0003, 'modelo__hidden_layer_sizes': (64,), 'modelo__batch_size': 1024, 'modelo__alpha': 1e-05}",0.9016232880338332,0.8904565951630511,0.0005435948275056225,4.6350893179575605,11
+"{'modelo__learning_rate_init': 0.0003, 'modelo__hidden_layer_sizes': (128,), 'modelo__batch_size': 4096, 'modelo__alpha': 0.0001}",0.90127547609521,0.8902918428521636,0.0002745171883459588,6.361908356348674,12
