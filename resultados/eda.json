@@ -1,0 +1,490 @@
+{
+ "n_treino": 1092535,
+ "n_teste": 364179,
+ "n_colunas_treino": 21,
+ "n_colunas_teste": 21,
+ "fracao_teste": 0.25000034323827464,
+ "periodo_treino": [
+  "2012-01-01 00:00:00",
+  "2017-01-18 23:45:00"
+ ],
+ "periodo_teste": [
+  "2012-01-01 00:00:00",
+  "2017-01-18 23:49:00"
+ ],
+ "ids_em_comum": 0,
+ "proporcao_ano": {
+  "treino": {
+   "2012": 0.2306,
+   "2013": 0.2105,
+   "2014": 0.1883,
+   "2015": 0.1806,
+   "2016": 0.1823,
+   "2017": 0.0078
+  },
+  "teste": {
+   "2012": 0.23,
+   "2013": 0.2108,
+   "2014": 0.1889,
+   "2015": 0.1804,
+   "2016": 0.1821,
+   "2017": 0.0078
+  }
+ },
+ "max_dif_proporcao_ano": 0.0006119915328276215,
+ "colunas_so_no_treino": [
+  "Arrest"
+ ],
+ "dicionario": [
+  {
+   "coluna": "ID",
+   "tipo_pandas": "int64",
+   "ausentes_pct": 0.0,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 1092535
+  },
+  {
+   "coluna": "Case Number",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.0001,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 1092467
+  },
+  {
+   "coluna": "Date",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.0,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 485004
+  },
+  {
+   "coluna": "Block",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.0,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 32113
+  },
+  {
+   "coluna": "IUCR",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.0,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 360
+  },
+  {
+   "coluna": "Primary Type",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.0,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 33
+  },
+  {
+   "coluna": "Description",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.0,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 338
+  },
+  {
+   "coluna": "Location Description",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.1138,
+   "ausentes_pct_teste": 0.114,
+   "unicos": 140
+  },
+  {
+   "coluna": "Domestic",
+   "tipo_pandas": "bool",
+   "ausentes_pct": 0.0,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 2
+  },
+  {
+   "coluna": "Beat",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.0,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 302
+  },
+  {
+   "coluna": "District",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.0001,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 23
+  },
+  {
+   "coluna": "Ward",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.0011,
+   "ausentes_pct_teste": 0.0005,
+   "unicos": 50
+  },
+  {
+   "coluna": "Community Area",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.0024,
+   "ausentes_pct_teste": 0.0038,
+   "unicos": 78
+  },
+  {
+   "coluna": "FBI Code",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.0,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 26
+  },
+  {
+   "coluna": "X Coordinate",
+   "tipo_pandas": "float64",
+   "ausentes_pct": 2.5441,
+   "ausentes_pct_teste": 2.5504,
+   "unicos": 65842
+  },
+  {
+   "coluna": "Y Coordinate",
+   "tipo_pandas": "float64",
+   "ausentes_pct": 2.5441,
+   "ausentes_pct_teste": 2.5504,
+   "unicos": 107169
+  },
+  {
+   "coluna": "Year",
+   "tipo_pandas": "int64",
+   "ausentes_pct": 0.0,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 6
+  },
+  {
+   "coluna": "Updated On",
+   "tipo_pandas": "str",
+   "ausentes_pct": 0.0,
+   "ausentes_pct_teste": 0.0,
+   "unicos": 958
+  },
+  {
+   "coluna": "Latitude",
+   "tipo_pandas": "float64",
+   "ausentes_pct": 2.5441,
+   "ausentes_pct_teste": 2.5504,
+   "unicos": 321394
+  },
+  {
+   "coluna": "Longitude",
+   "tipo_pandas": "float64",
+   "ausentes_pct": 2.5441,
+   "ausentes_pct_teste": 2.5504,
+   "unicos": 321278
+  },
+  {
+   "coluna": "Location",
+   "tipo_pandas": "str",
+   "ausentes_pct": 2.5441,
+   "ausentes_pct_teste": 2.5504,
+   "unicos": 321551
+  },
+  {
+   "coluna": "Arrest",
+   "tipo_pandas": "int8",
+   "ausentes_pct": 0.0,
+   "ausentes_pct_teste": 100.0,
+   "unicos": 2
+  }
+ ],
+ "taxa_prisao": 0.25899124513173494,
+ "acuracia_classe_majoritaria": 0.7410087548682651,
+ "por_tipo_top": [
+  {
+   "tipo": "THEFT",
+   "n": 247310,
+   "taxa": 0.111
+  },
+  {
+   "tipo": "BATTERY",
+   "n": 197372,
+   "taxa": 0.2293
+  },
+  {
+   "tipo": "CRIMINAL DAMAGE",
+   "n": 116506,
+   "taxa": 0.0649
+  },
+  {
+   "tipo": "NARCOTICS",
+   "n": 101662,
+   "taxa": 0.9934
+  },
+  {
+   "tipo": "ASSAULT",
+   "n": 68621,
+   "taxa": 0.2337
+  },
+  {
+   "tipo": "OTHER OFFENSE",
+   "n": 65882,
+   "taxa": 0.21
+  },
+  {
+   "tipo": "BURGLARY",
+   "n": 62745,
+   "taxa": 0.0533
+  },
+  {
+   "tipo": "DECEPTIVE PRACTICE",
+   "n": 56491,
+   "taxa": 0.1181
+  },
+  {
+   "tipo": "MOTOR VEHICLE THEFT",
+   "n": 45739,
+   "taxa": 0.07
+  },
+  {
+   "tipo": "ROBBERY",
+   "n": 42909,
+   "taxa": 0.0959
+  },
+  {
+   "tipo": "CRIMINAL TRESPASS",
+   "n": 27700,
+   "taxa": 0.7004
+  },
+  {
+   "tipo": "WEAPONS VIOLATION",
+   "n": 12943,
+   "taxa": 0.798
+  },
+  {
+   "tipo": "PUBLIC PEACE VIOLATION",
+   "n": 9858,
+   "taxa": 0.7574
+  },
+  {
+   "tipo": "OFFENSE INVOLVING CHILDREN",
+   "n": 8602,
+   "taxa": 0.1604
+  },
+  {
+   "tipo": "PROSTITUTION",
+   "n": 5687,
+   "taxa": 0.9954
+  }
+ ],
+ "acuracia_teto_so_iucr": 0.8863221773215504,
+ "n_iucr": 360,
+ "frac_linhas_iucr_quase_puro": 0.46732507425391406,
+ "frac_linhas_iucr_ambiguo": 0.2558453504922039,
+ "acuracia_teto_iucr_local": 0.8929691039646327,
+ "n_iucr_local": 9457,
+ "n_iucr_local_raros": 7195,
+ "taxa_por_hora": {
+  "0": 0.2052,
+  "1": 0.2454,
+  "2": 0.2205,
+  "3": 0.198,
+  "4": 0.1705,
+  "5": 0.1359,
+  "6": 0.1931,
+  "7": 0.1629,
+  "8": 0.1689,
+  "9": 0.163,
+  "10": 0.2628,
+  "11": 0.3187,
+  "12": 0.2496,
+  "13": 0.2812,
+  "14": 0.2704,
+  "15": 0.26,
+  "16": 0.2614,
+  "17": 0.2457,
+  "18": 0.2791,
+  "19": 0.3385,
+  "20": 0.3232,
+  "21": 0.314,
+  "22": 0.2987,
+  "23": 0.2996
+ },
+ "taxa_por_ano": {
+  "2012": 0.2695,
+  "2013": 0.2812,
+  "2014": 0.2879,
+  "2015": 0.2639,
+  "2016": 0.1891,
+  "2017": 0.1691
+ },
+ "n_por_ano": {
+  "2012": 251895,
+  "2013": 229949,
+  "2014": 205728,
+  "2015": 197308,
+  "2016": 199141,
+  "2017": 8514
+ },
+ "taxa_tipo_ano": {
+  "BATTERY": {
+   "2012": 0.2208,
+   "2013": 0.2397,
+   "2014": 0.2526,
+   "2015": 0.2362,
+   "2016": 0.1997,
+   "2017": 0.1904
+  },
+  "CRIMINAL TRESPASS": {
+   "2012": 0.7372,
+   "2013": 0.7513,
+   "2014": 0.7231,
+   "2015": 0.6835,
+   "2016": 0.5814,
+   "2017": 0.5958
+  },
+  "NARCOTICS": {
+   "2012": 0.9926,
+   "2013": 0.9864,
+   "2014": 0.9948,
+   "2015": 0.9996,
+   "2016": 0.999,
+   "2017": 1.0
+  },
+  "THEFT": {
+   "2012": 0.1099,
+   "2013": 0.1082,
+   "2014": 0.1201,
+   "2015": 0.1161,
+   "2016": 0.1026,
+   "2017": 0.0925
+  },
+  "WEAPONS VIOLATION": {
+   "2012": 0.8348,
+   "2013": 0.8213,
+   "2014": 0.8309,
+   "2015": 0.7923,
+   "2016": 0.7103,
+   "2017": 0.8
+  }
+ },
+ "frac_narcoticos_ano": {
+  "2012": 0.1056,
+  "2013": 0.1116,
+  "2014": 0.1054,
+  "2015": 0.0913,
+  "2016": 0.0471,
+  "2017": 0.0377
+ },
+ "frac_minuto_zero": 0.347031445216858,
+ "taxa_minuto_zero": {
+  "0": 0.3473,
+  "1": 0.0929
+ },
+ "taxa_meia_noite": {
+  "0": 0.2638,
+  "1": 0.0546
+ },
+ "n_locais": 141,
+ "por_local_top": [
+  {
+   "local": "STREET",
+   "n": 247731,
+   "taxa": 0.253
+  },
+  {
+   "local": "RESIDENCE",
+   "n": 175239,
+   "taxa": 0.1254
+  },
+  {
+   "local": "APARTMENT",
+   "n": 138794,
+   "taxa": 0.1694
+  },
+  {
+   "local": "SIDEWALK",
+   "n": 120532,
+   "taxa": 0.4813
+  },
+  {
+   "local": "OTHER",
+   "n": 41670,
+   "taxa": 0.1424
+  },
+  {
+   "local": "PARKING LOT/GARAGE(NON.RESID.)",
+   "n": 31242,
+   "taxa": 0.2337
+  },
+  {
+   "local": "ALLEY",
+   "n": 23825,
+   "taxa": 0.4688
+  },
+  {
+   "local": "RESIDENTIAL YARD (FRONT/BACK)",
+   "n": 22880,
+   "taxa": 0.2396
+  },
+  {
+   "local": "SMALL RETAIL STORE",
+   "n": 21604,
+   "taxa": 0.2862
+  },
+  {
+   "local": "SCHOOL, PUBLIC, BUILDING",
+   "n": 19459,
+   "taxa": 0.3104
+  },
+  {
+   "local": "RESTAURANT",
+   "n": 19424,
+   "taxa": 0.1998
+  },
+  {
+   "local": "RESIDENCE-GARAGE",
+   "n": 19374,
+   "taxa": 0.0548
+  }
+ ],
+ "n_blocos": 32113,
+ "blocos_com_menos_de_5": 0.18830380219848658,
+ "taxa_distrito_min_max": [
+  0.1687749751838937,
+  0.4392662498219996
+ ],
+ "coord_ausente_pct": 2.5499411918153654,
+ "coord_fora_chicago": 64,
+ "taxa_coord_ausente": {
+  "0": 0.2612,
+  "1": 0.1752
+ },
+ "coord_ausente_por_ano": {
+  "2012": 0.0028,
+  "2013": 0.0079,
+  "2014": 0.0187,
+  "2015": 0.0123,
+  "2016": 0.0532,
+  "2017": 0.9972
+ },
+ "corr_x_longitude": 0.9999218192194888,
+ "frac_domestico": 0.15098006013537324,
+ "taxa_domestico": {
+  "0": 0.2706,
+  "1": 0.1936
+ },
+ "updated_dias_mais_comuns": {
+  "2016-02-04": 681756,
+  "2015-08-17": 118718,
+  "2016-04-15": 6369,
+  "2015-09-10": 5130,
+  "2015-10-09": 4827
+ },
+ "updated_frac_lote_principal": 0.6240129606831818,
+ "taxa_updated_lote": 0.27768047431896603,
+ "taxa_updated_fora_lote": 0.20776824019639734,
+ "frac_updated_fora_lote": 0.26732415895142947,
+ "taxa_updated_atraso_curto_recente": 0.19467707344513588,
+ "taxa_updated_atraso_longo_recente": 0.29700579924170145,
+ "case_number_repetidos_treino": 67,
+ "case_number_em_comum_teste": 45,
+ "case_number_ausente_treino": 1,
+ "iucr_determina_tipo": false,
+ "iucr_determina_descricao": true,
+ "frac_iucr_com_descricao_unica": 1.0,
+ "year_igual_data": true
+}
