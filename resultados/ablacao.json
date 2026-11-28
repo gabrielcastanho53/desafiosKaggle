@@ -1,0 +1,106 @@
+{
+ "completo": {
+  "acc_media": 0.8953830722820345,
+  "acc_dp": 0.0005641807183576971,
+  "folds": [
+   0.8948033820349416,
+   0.8954154891708522,
+   0.8959303456403098
+  ],
+  "removidos": []
+ },
+ "com Updated On": {
+  "acc_media": 0.8975416557021307,
+  "acc_dp": 0.000683377575511978,
+  "folds": [
+   0.8967769985011956,
+   0.897755225793165,
+   0.8980927428120317
+  ],
+  "removidos": []
+ },
+ "sem tipo de crime": {
+  "acc_media": 0.8006170650130239,
+  "acc_dp": 0.0012358982763945728,
+  "folds": [
+   0.7994348020090843,
+   0.8005160005949452,
+   0.8019003924350423
+  ],
+  "removidos": [
+   "fbi",
+   "iucr",
+   "iucr_ano",
+   "iucr_beat",
+   "iucr_local",
+   "tipo"
+  ]
+ },
+ "sem local da ocorrência (Location Description)": {
+  "acc_media": 0.8932855088879482,
+  "acc_dp": 0.000702877114707479,
+  "folds": [
+   0.8924808072949441,
+   0.8935963296454356,
+   0.8937793897234648
+  ],
+  "removidos": [
+   "iucr_local",
+   "local"
+  ]
+ },
+ "sem geografia": {
+  "acc_media": 0.8928926924705102,
+  "acc_dp": 0.00016220778324266166,
+  "folds": [
+   0.8927096323924808,
+   0.8929498987448944,
+   0.8930185462741553
+  ],
+  "removidos": [
+   "ala",
+   "area",
+   "beat",
+   "bloco",
+   "coord_ausente",
+   "distrito",
+   "iucr_beat",
+   "latitude",
+   "longitude"
+  ]
+ },
+ "sem tempo": {
+  "acc_media": 0.8944487031337598,
+  "acc_dp": 0.00041240129772936423,
+  "folds": [
+   0.893973891056371,
+   0.8946546457215427,
+   0.8947175726233654
+  ],
+  "removidos": [
+   "ano",
+   "dia_ano",
+   "dia_mes",
+   "dia_semana",
+   "dia_um",
+   "fim_semana",
+   "hora",
+   "iucr_ano",
+   "meia_noite",
+   "mes",
+   "minuto_zero"
+  ]
+ },
+ "sem doméstico": {
+  "acc_media": 0.8952953559946456,
+  "acc_dp": 0.0004410080631604607,
+  "folds": [
+   0.8948262645446953,
+   0.8953582828964681,
+   0.8957015205427731
+  ],
+  "removidos": [
+   "domestico"
+  ]
+ }
+}
