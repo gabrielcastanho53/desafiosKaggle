@@ -1,0 +1,17 @@
+{
+ "tecnica": "stacking",
+ "bases": [
+  "logistica",
+  "mlp",
+  "floresta",
+  "boosting"
+ ],
+ "pesos": {
+  "logistica": -0.1378999948501587,
+  "mlp": 0.358599990606308,
+  "floresta": 0.27320000529289246,
+  "boosting": 0.5023999810218811
+ },
+ "intercepto": 0.009788964875042439,
+ "tempo_treino_s": 2008.231783793999
+}

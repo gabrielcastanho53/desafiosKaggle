@@ -1,0 +1,8 @@
+{
+ "tecnica": "regra_iucr",
+ "params": {},
+ "n_treino": 1092535,
+ "acuracia_treino_completo": 0.8863221773215504,
+ "tempo_treino_s": 0.05350029699911829,
+ "taxa_prevista_teste": 0.18990386595602712
+}

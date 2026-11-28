@@ -1,0 +1,8 @@
+{
+ "tecnica": "baseline",
+ "params": {},
+ "n_treino": 1092535,
+ "acuracia_treino_completo": 0.7410087548682651,
+ "tempo_treino_s": 0.09283550599502632,
+ "taxa_prevista_teste": 0.0
+}

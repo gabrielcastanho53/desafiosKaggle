@@ -1,0 +1,12 @@
+{
+ "tecnica": "logistica",
+ "params": {
+  "C": 0.1,
+  "class_weight": null,
+  "interacoes": true
+ },
+ "n_treino": 1092535,
+ "acuracia_treino_completo": 0.8976865729702024,
+ "tempo_treino_s": 33.830173709997325,
+ "taxa_prevista_teste": 0.18898673454537465
+}

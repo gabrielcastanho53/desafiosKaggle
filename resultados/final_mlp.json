@@ -1,0 +1,16 @@
+{
+ "tecnica": "mlp",
+ "params": {
+  "learning_rate_init": 0.001,
+  "hidden_layer_sizes": [
+   256,
+   128
+  ],
+  "batch_size": 256,
+  "alpha": 0.01
+ },
+ "n_treino": 1092535,
+ "acuracia_treino_completo": 0.8991940761623197,
+ "tempo_treino_s": 1224.4698678970017,
+ "taxa_prevista_teste": 0.1887643164487793
+}

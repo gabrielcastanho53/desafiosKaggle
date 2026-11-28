@@ -1,0 +1,12 @@
+{
+ "tecnica": "floresta",
+ "params": {
+  "min_samples_leaf": 3,
+  "max_features": 0.3,
+  "max_depth": null
+ },
+ "n_treino": 1092535,
+ "acuracia_treino_completo": 0.9187907023573616,
+ "tempo_treino_s": 665.4547460050017,
+ "taxa_prevista_teste": 0.1893546854706065
+}

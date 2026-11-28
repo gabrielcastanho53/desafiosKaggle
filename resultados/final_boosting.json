@@ -1,0 +1,14 @@
+{
+ "tecnica": "boosting",
+ "params": {
+  "min_samples_leaf": 100,
+  "max_leaf_nodes": 63,
+  "max_features": 0.4,
+  "learning_rate": 0.05,
+  "l2_regularization": 0.1
+ },
+ "n_treino": 1092535,
+ "acuracia_treino_completo": 0.9012974412719044,
+ "tempo_treino_s": 84.4769961819984,
+ "taxa_prevista_teste": 0.19002743156524676
+}
