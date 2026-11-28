@@ -9,3 +9,4 @@ relatorio/relatorio.typ
 # sistema e Word
 .DS_Store
 ~$*
+node_modules/
