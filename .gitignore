@@ -10,3 +10,7 @@ relatorio/relatorio.typ
 .DS_Store
 ~$*
 node_modules/
+# relatório: entregue à parte, fora do repositório
+relatorio/
+ML_Kaggle_*.pdf
+ML_Kaggle_*.docx

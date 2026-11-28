@@ -38,13 +38,9 @@ O `typst` (incluído no requirements) só é usado para gerar o PDF do relatóri
 | 4 | `04_submissoes.py` | Modelos finais em 100% do treino, stacking e `submissoes/*.csv` | 40 min |
 | 5 | `05_analises.py` | Curvas de aprendizado, épocas da MLP, importância, ablação, validação temporal, McNemar | 2 h 15 min |
 | 6 | `06_figuras.py` | Figuras e `resultados/tabela_comparacao.csv` | 1 min |
-| 7 | `07_relatorio.py` | Gera `ML_Kaggle_CastanhoDaRosa_Mariane.pdf` a partir de `resultados/` | 10 s |
+| 7 | `07_relatorio.py` | Gera o relatório em PDF a partir de `resultados/` (usa a pasta `relatorio/`, entregue junto com o relatório e fora deste repositório) | 10 s |
 
 \* Intel Core i7-9750H, 16 GB de RAM, sem GPU.
-
-A versão editável em Word é gerada a partir do mesmo texto com
-`node relatorio/para_docx.js . ML_Kaggle_CastanhoDaRosa_Mariane.docx` (requer Node.js e
-`npm install docx`; rode depois do passo 7).
 
 Cada script aceita uma lista de técnicas para rodar só parte, por exemplo
 `python 03_validacao_cruzada.py boosting,floresta`.
@@ -65,9 +61,7 @@ src/dados.py       leitura, engenharia de atributos, pré-processadores, divisõ
 src/modelos.py     construtores das técnicas (Pipeline completo) e a regra por IUCR
 src/avaliacao.py   métricas e validação cruzada
 src/graficos.py    estilo único das figuras
-relatorio/modelo.typ       texto do relatório com marcadores «nome»
-relatorio/dados_dupla.json nomes, matrículas e links da dupla
-relatorio/para_docx.js     converte o relatório para Word (.docx)
+relatorio/         modelo do relatório (entregue com o relatório, fora deste repositório)
 resultados/        números (json/csv) produzidos pelos scripts
 figuras/           figuras (png) produzidas pelos scripts
 submissoes/        arquivos enviados ao Kaggle
